@@ -71,6 +71,7 @@ body.scrolled header{border-bottom-color:var(--line)}
 .hero{position:relative;background:none;padding:0;color:var(--ink)}
 .hbox{position:relative}
 .hero .stage{position:relative;height:clamp(520px,calc(100svh - 210px),860px);border-radius:0;overflow:hidden;background:#e9e5df;container-type:size;aspect-ratio:auto;box-shadow:none;margin-inline:0}
+.scene{position:absolute;inset:-3%;transition:transform .8s var(--ease)}
 .hero .scene{--W:calc(max(100cqw,177.78cqh)*1.03);inset:auto;width:var(--W);aspect-ratio:16/9;left:calc(50cqw - var(--W)*.49);top:calc((100cqh - var(--W)*.5625)*.08)}
 .scene img{width:100%;height:100%;object-fit:cover;display:block}
 .hero h1{position:absolute;z-index:3;top:clamp(22px,3vw,44px);left:max(18px,4.5vw);right:max(18px,4.5vw);margin:0;color:#151515;font-size:clamp(34px,4vw,70px);font-weight:800;letter-spacing:-.045em;line-height:.95;pointer-events:none;text-wrap:balance}
